@@ -1,50 +1,69 @@
-# Welcome to your Expo app 👋
+# Grateful Aura Tracker 🌸
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
 
-1. Install dependencies
+A wellness inspoired application built with React Native and Expo. This app allows users to log their daily "aura" /mood, visualize emotional trends over 30 days via `AsyncStorage`, and map their "Happy Memory Spots" using interactive GPS pinning.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+![App Screenshot](screencap.png)
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Aura Logging:** A custom grid of buttons mapped to a quantitative wellness spectrum.
+- **Reflection Trends:** A dynamic `LineChart` powered by `react-native-chart-kit` showing the last 6 logged entries.
+- **Aura Map:** A persistent `MapView` that automatically pins your location when a mood is logged.
+- **30-Day Persistence:** Full data retention using `AsyncStorage` to track long-term wellness.
+- **Smart Zoom:** A custom "See All" feature using `useRef` to frame all global memories instantly.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Local Build Instructions
 
-When you're ready, run:
+Follow these steps to run Grateful Aura Tracker on your local macOS environment:
+
+### 1. Prerequisites
+
+- Ensure Node.js (v22+) is installed.
+- Install the Expo Go app on your physical device or have the Xcode iOS Simulator ready.
+- Ensure Watchman is installed and running.
+
+### 2. Installation
+
+Navigate to the project directory and install the necessary dependencies:
 
 ```bash
-npm run reset-project
+cd MyGratitudeApp
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 3. Start the Development Server
 
-## Learn more
+Run the following command to start the Metro Bundler. Use the `--clear` flag to ensure a clean cache:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npx expo start --clear
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 4. Launch the App
 
-## Join the community
+| Platform | Instructions |
+|---|---|
+| iOS Simulator | Press `i` in the terminal |
+| Android Emulator | Press `a` in the terminal |
+| Physical Device | Scan the QR code in your terminal using the Expo Go app |
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+##  Details
+
+| Detail | Info |
+|---|---|
+| Framework | Expo SDK |
+| Icons / Aesthetic | Custom Y2K/Girly theme with `react-native-safe-area-context` for modern notched displays |
+| Storage Logic | Asynchronous JSON serialization for coordinate and mood arrays |
+
+---
+

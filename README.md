@@ -6,7 +6,7 @@ A wellness inspoired application built with React Native and Expo. This app allo
 
 ---
 
-![App Screenshot](screencap.png)
+<img src="screencap.png" alt="App Screenshot" width="300"/>
 
 ---
 
